@@ -60,12 +60,9 @@ Dashboard Screenshot.png
 
 
 
-```
-images/dashboard.png<img width="1166" height="746" alt="Screenshot 2026-07-19 000551" src="https://github.com/user-attachments/assets/23ba015d-42d1-416f-93cf-db91a1f43085" />
+<a href="https://github.com/sivasaminathan26/RETAIL-SALES-ANALYTICS-DASHBOARD/blob/main/Screenshot%202026-07-19%20000551.png"> Dashboard View
 
-```
 
----
 
 ## 🎯 Skills Demonstrated
 
